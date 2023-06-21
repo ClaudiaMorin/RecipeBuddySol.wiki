@@ -1,1 +1,1 @@
-[[https://github.com/ClaudiaMorin/RecipeBuddySol/images/RBSearch.png|alt=RecipeBuddyLogin]]
+[[https://github.com/ClaudiaMorin/RecipeBuddySol/blob/master/images/RBSearch.png)]]
