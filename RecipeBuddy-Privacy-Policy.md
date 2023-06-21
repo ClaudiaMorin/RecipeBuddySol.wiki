@@ -1,5 +1,6 @@
  Privacy Policy
-This privacy policy applies to the RecipeBuddy Application that can be downloaded from the Microsoft Store – [RecipeBuddy]([https://apps.microsoft.com/store/detail/recipebuddy/9MTX43LBHD1W?hl=en-us&gl=us)
+This privacy policy applies to the RecipeBuddy Application that can be downloaded from the Microsoft Store – 
+[RecipeBuddy]([https://apps.microsoft.com/store/detail/recipebuddy/9MTX43LBHD1W?hl=en-us&gl=us)
 
 What personal information does RecipeBuddy use?
 RecipeBuddy does not require, access, transmit or retain any personally identifiable information about the user, the user can choose any username and password to create an account on their app – all this data is kept in a SQLite DB on the users computer, nothing is transmitted or retained in any centralized location.
